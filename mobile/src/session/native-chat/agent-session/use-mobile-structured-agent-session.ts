@@ -272,6 +272,7 @@ export function useMobileStructuredAgentSession(
       ...useMobileStructuredReadError(state),
       clearing,
       hasMore: state.hasOlder && olderPages !== 'unavailable' && !clearing,
+      hasOlder: state.hasOlder,
       loadingEarlier: olderPages === 'loading',
       olderPages,
       loadEarlier,
